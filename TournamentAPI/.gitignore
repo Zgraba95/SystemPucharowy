@@ -1,0 +1,7 @@
+﻿# Ignoruj pliki tymczasowe Visual Studio (naprawia błąd Permission Denied)
+.vs/
+[Bb]in/
+[Oo]bj/
+
+# NIE ignoruj bazy danych - chcemy ją wysłać dla prowadzącego
+!tournament.db
